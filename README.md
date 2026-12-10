@@ -1,5 +1,10 @@
 # CloudLens: pipeline de imagens serverless no LocalStack
 
+> ### 🎥 Apresentação em vídeo · Rafael
+> Apresentação individual gravada (rosto e tela), com o resumo do projeto e a demonstração na prática das Atividades #1 (S3), #2 (DynamoDB) e #3 (Lambda) no LocalStack.
+>
+> **[▶ Assistir ao vídeo (MP4, 117 MB)](https://github.com/JP-batista/aws-serverless-storage-auth/releases/download/video-apresentacao-rafael/apresentacao-cloudlens-rafael.mp4)** · [página do vídeo](https://github.com/JP-batista/aws-serverless-storage-auth/releases/tag/video-apresentacao-rafael)
+
 API Gateway, Lambda, DynamoDB, S3, SQS e SNS, rodando localmente.
 
 ```
